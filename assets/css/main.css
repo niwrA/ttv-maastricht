@@ -153,3 +153,23 @@ input:focus,textarea:focus,select:focus{outline-color:#829d64}
   .print-sheet h1{font:700 22pt Arial,sans-serif;letter-spacing:0;margin:0 0 14mm}
   .print-sheet pre{white-space:pre-wrap;overflow-wrap:anywhere;font:10pt/1.5 Arial,sans-serif}
 }
+
+/* Competition information and live results links. */
+.competition-section{margin-top:78px;padding-top:52px;border-top:1px solid #e2e7df}
+.competition-section>h2{max-width:720px;font-size:clamp(34px,4vw,52px);margin-bottom:16px}
+.competition-intro{max-width:760px;color:#61736b;font-size:15px;line-height:1.8;margin-bottom:28px}
+.competition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.competition-card{display:flex;flex-direction:column;align-items:flex-start;background:#f3f5ef;padding:28px}
+.competition-label{font-size:10px;font-weight:900;letter-spacing:.16em;color:#6c8f35}
+.competition-card h3{font-size:27px;line-height:1.1;margin:14px 0 10px}
+.competition-card p{color:#61736b;font-size:13px;line-height:1.75;margin-bottom:20px}
+.competition-link{font-size:12px;font-weight:900;line-height:1.5;text-decoration:underline;text-underline-offset:4px;margin-top:auto}
+.competition-link span{margin-left:5px}
+.app-links{display:flex;flex-wrap:wrap;gap:9px 18px;margin-top:14px}
+.app-links a{font-size:11px;font-weight:700;color:#526b5d;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.competition-section{margin-top:54px;padding-top:36px}.competition-grid{grid-template-columns:1fr}.competition-card{padding:23px 20px}.competition-section>h2{font-size:38px}}
+.competition-app-note{color:#61736b;font-size:11px;line-height:1.6;margin:-8px 0 12px}
+
+.competition-card .competition-link{margin-bottom:12px}
+.competition-card .competition-app-note{margin:0 0 10px}
+.competition-card .competition-app-note+.app-links{margin-top:0}
