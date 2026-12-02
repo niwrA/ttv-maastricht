@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TTV Maastricht//New Year Tournament 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:new-year-tournament-2027@ttvmaastricht.nl
+DTSTAMP:20261202T000000Z
+DTSTART:20270110T110000Z
+SUMMARY:New Year tournament and reception - TTV Maastricht
+LOCATION:TTV Maastricht
+DESCRIPTION:New Year tournament starts at 12:00 noon. New Year reception from around 16:00.\nLocation: TTV Maastricht.
+END:VEVENT
+END:VCALENDAR
