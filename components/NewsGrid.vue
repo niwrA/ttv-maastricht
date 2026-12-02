@@ -13,7 +13,7 @@ type NewsEvent = {
 type FeaturedArticle = {
   greeting: string
   paragraphs: string[]
-  registrationEmail?: string
+  registrationUrl?: string
   signOff: string[]
 }
 
@@ -77,9 +77,9 @@ const columns = computed(() => [
           <div v-if="column.featured && item.featuredArticle" class="news-event-full-article">
             <p class="news-event-greeting">{{ item.featuredArticle.greeting }}</p>
             <p v-for="(paragraph, paragraphIndex) in item.featuredArticle.paragraphs" :key="paragraphIndex">{{ paragraph }}</p>
-            <p v-if="item.featuredArticle.registrationEmail">
-              {{ locale === 'en' ? 'You can also register by email at' : 'Je kunt je ook aanmelden per e-mail via' }}
-              <a :href="`mailto:${item.featuredArticle.registrationEmail}`">{{ item.featuredArticle.registrationEmail }}</a>.
+            <p v-if="item.featuredArticle.registrationUrl">
+              {{ locale === 'en' ? 'You can also' : 'Je kunt je ook' }}
+              <a :href="item.featuredArticle.registrationUrl">{{ locale === 'en' ? 'register by email' : 'aanmelden per e-mail' }}</a>.
             </p>
             <div class="news-event-signoff"><p v-for="(line, lineIndex) in item.featuredArticle.signOff" :key="`signoff-${lineIndex}`">{{ line }}</p></div>
           </div>

@@ -14,7 +14,7 @@ useSeoMeta({title:'Nieuwjaarstoernooi en nieuwjaarsreceptie | TTV Maastricht',de
     <h2>Nieuwjaarsreceptie – aanvang circa 16.00 uur</h2>
     <p>Vanaf circa 16.00 uur verwelkomen we alle leden en ouders graag op de nieuwjaarsreceptie. Onder het genot van een hapje en een drankje blikken we terug op het afgelopen jaar en kijken we vooruit. Er is volop gelegenheid om wensen en ideeën voor het nieuwe jaar met ons te delen.</p>
     <h2>Aanmelden voor het toernooi</h2>
-    <p>Het inschrijfformulier hangt op het prikbord in de barruimte. Je kunt je ook aanmelden per e-mail via <a href="mailto:roland.ummels@home.nl">roland.ummels@home.nl</a>.</p>
+    <p>Het inschrijfformulier hangt op het prikbord in de barruimte. Je kunt je ook <a class="article-back" :href="newYearRegistrationLink('nl')">aanmelden per e-mail</a>.</p>
     <p>We hopen op een grote opkomst en kijken ernaar uit om samen het nieuwe tafeltennisjaar sportief en gezellig te beginnen.</p>
     <p>Met vriendelijke groet,<br>Namens het bestuur,<br>Johan Derks<br>Voorzitter, TTV Maastricht</p>
   </div>
